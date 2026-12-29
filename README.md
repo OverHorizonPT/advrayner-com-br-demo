@@ -87,3 +87,5 @@ Defesa técnica em Portugal desde o primeiro contato com as autoridades, com as 
 ---
 
 Prints de dezembro de 2026. Textos, fotos, vídeos e marcas pertencem ao escritório do Dr. Francis Rayner e estão aqui só para apresentação.
+
+Desenvolvido por [João Paula](https://github.com/joaopeccanha18) na [OverHorizon](https://github.com/OverHorizonPT).
